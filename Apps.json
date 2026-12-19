@@ -12,16 +12,16 @@
       "subtitle": "App Sign IPA",
       "iconURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/LCsignn.jpg",
       "tintColor": "848ef9",
-      "version": "1.5.4",
-      "versionDate": "2026-11-01T02:11:53Z",
+      "version": "1.5-7",
+      "versionDate": "2026-12-01T02:11:53Z",
       "size": 21000000,
-      "downloadURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/LCSign-1.5-4.ipa",
+      "downloadURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/LCSign-1.5-7.ipa",
       "versions": [
         {
-          "version": "1.5.4",
+          "version": "1.5-7",
           "date": "2026-11-01T02:11:53Z",
           "size":21000000,
-          "downloadURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/LCSign-1.5-4.ipa"
+          "downloadURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/LCSign-1.5-7.ipa"
         }
       ],
       "screenshotURLs": [
@@ -37,18 +37,18 @@
       "bundleIdentifier": "mdh.xsign",
       "developerName": "Mai Hồng Vũ",
       "subtitle": "App Sign IPA - IOS 26",
-      "iconURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/xSign.jpg",
+      "iconURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/MDH.v1.jpg",
       "tintColor": "848ef9",
-      "version": "2.2.1",
-      "versionDate": "2026-11-01T02:11:53Z",
+      "version": "2.4.2",
+      "versionDate": "2026-12-01T02:11:53Z",
       "size": 18920000,
-      "downloadURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/xSign_v1.9.8.ipa",
+      "downloadURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/xSign-v2.4.2.ipa",
       "versions": [
         {
-          "version": "1.9.8",
+          "version": "2.4.2",
           "date": "2026-11-01T02:11:53Z",
           "size":18920000,
-          "downloadURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/xSign_v1.9.8.ipa"
+          "downloadURL": "https://github.com/duyhungmdh/MDHIOS/releases/download/All/xSign-v2.4.2.ipa"
         }
       ],
       "screenshotURLs": [
